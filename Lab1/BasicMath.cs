@@ -11,7 +11,7 @@ public static class BasicMath
 
     public static double Abs(double x)
     {
-        return x+100;
+        return x-1;
     }
 
     public static double Power(double x, int exponent)
